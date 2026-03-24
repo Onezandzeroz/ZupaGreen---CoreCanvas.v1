@@ -1,0 +1,12 @@
+{
+  "id": "5",
+  "name": "Slarty Bartfast",
+  "position": "Administrerende direktør",
+  "bio": "Har arbejdet som Konge",
+  "image": "/api/attachments/1773607715175_SlartBartFast.jpg",
+  "email": "deber@gmail.com",
+  "phone": "8997744",
+  "isLeader": true,
+  "department": "AI",
+  "order": 1
+}

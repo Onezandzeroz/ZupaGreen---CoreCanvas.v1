@@ -1,0 +1,24 @@
+{
+  "title": "Kolding Sygehus - Operationsstuer",
+  "slug": "kolding-sygehus-operationsstuer",
+  "category": "Sundhed",
+  "client": "Region Syddanmark",
+  "location": "Kolding",
+  "year": "2024",
+  "totalentreprenor": "Fagentreprise",
+  "projektering": "Ingeniør'ne",
+  "anlaeg": "Exhausto VEX4030, procesventilation med højtryksventilatorer",
+  "challenge": "Operationsstuerne på Kolding Sygehus krævede avanceret ventilation med mulighed for effektiv bortventilering af dampe under operationer. Udfordringen var at sikre korrekt luftkvalitet og temperatur under operationer med specifikke krav til luftudskiftning.",
+  "solution": "Der er i alle operationsstuer udført procesventilation med højtryksventilatorer, således diverse dampe kan bortventileres effektivt under operationerne. Exhausto VEX4030 anlæg sikrer grundluftudskiftningen.",
+  "result": "Operationsstuerne har nu optimal ventilation til kirurgiske indgreb. Medicinsk personale arbejder under trykke forhold med effektiv bortledning af operationsdampe.",
+  "image": "/api/attachments/Region Syddanmark - Kolding Sygehus.png",
+  "technologies": [
+    "Sygehusventilation",
+    "Operationsstuer",
+    "Procesventilation",
+    "Højtryksventilatorer",
+    "Exhausto"
+  ],
+  "featured": true,
+  "order": 5
+}

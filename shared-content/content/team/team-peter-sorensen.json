@@ -1,0 +1,12 @@
+{
+  "id": "3",
+  "name": "Peter Sørensen",
+  "position": "Teknisk Chef",
+  "bio": "Peter leder vores tekniske team og sikrer at alle projekter udføres til højeste standard.",
+  "image": "/api/attachments/peter-sorensen.png",
+  "email": "ps@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": true,
+  "department": "Ledelse",
+  "order": 3
+}

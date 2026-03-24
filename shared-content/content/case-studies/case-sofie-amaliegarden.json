@@ -1,0 +1,24 @@
+{
+  "title": "Sofie Amaliegården - Boligbyggeri",
+  "slug": "sofie-amaliegarden-boligbyggeri",
+  "category": "Boligbyggeri",
+  "client": "BoligNU",
+  "location": "København",
+  "year": "2025",
+  "totalentreprenor": "Egil Rasmussen",
+  "projektering": "Rambøll og Deber Ventilation",
+  "anlaeg": "Genvex Eco190XL, Exhausto VEX340",
+  "challenge": "Sofie Amaliegården er et boligbyggeri med 100 boliger, der krævede en effektiv og energieffektiv ventilationsløsning. Udfordringen var at etablere decentral ventilation i alle boliger med minimalt pladsforbrug og lavt energiforbrug.",
+  "solution": "I 100 boliger er der etableret decentral ventilation med Genvex Eco190XL og Exhausto VEX340 anlæg. Hver bolig har sit eget ventilationsanlæg, hvilket sikrer optimal luftkvalitet og individuel styring.",
+  "result": "Succesfuld implementering med decentral ventilation i alle 100 boliger. Beboerne nyder godt af frisk luft og lavt energiforbrug med individuel temperaturstyring.",
+  "image": "/api/attachments/Sofie Amaliegården.png",
+  "technologies": [
+    "Boligventilation",
+    "Decentral ventilation",
+    "Genvex",
+    "Exhausto",
+    "Energibesparelse"
+  ],
+  "featured": false,
+  "order": 3
+}

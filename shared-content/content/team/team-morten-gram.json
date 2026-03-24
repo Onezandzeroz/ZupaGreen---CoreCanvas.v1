@@ -1,0 +1,26 @@
+{
+  "name": "Morten Gram",
+  "position": "Overmontør, værkstedsansvarlig",
+  "department": "Værksted",
+  "email": "mg@deberventilation.dk",
+  "phone": "+45 2481 5111",
+  "experience": "15+ år",
+  "bio": "Morten Gram er overmontør og værkstedsansvarlig hos Deber Ventilation med ansvar for værkstedet og montagearbejde. Han sikrer at alle installationer udføres til højeste standard og koordinerer værkstedets daglige drift.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Montage",
+    "Værkstedsledelse",
+    "Kvalitetskontrol",
+    "Teknisk koordinering"
+  ],
+  "certifications": [
+    "Svejsecertificering"
+  ],
+  "specialties": [
+    "Værkstedsdrift",
+    "Montageplanlægning",
+    "Kvalitetssikring"
+  ],
+  "isLeader": false,
+  "order": 5
+}

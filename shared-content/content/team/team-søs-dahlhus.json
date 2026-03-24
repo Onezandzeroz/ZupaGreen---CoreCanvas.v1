@@ -1,0 +1,23 @@
+{
+  "name": "Søs Dahlhus",
+  "position": "Administrationschef",
+  "department": "Administration",
+  "email": "sd@deberventilation.dk",
+  "phone": "+45 2575 7907",
+  "experience": "25+ år",
+  "bio": "Søs Dahlhus er administrationschef hos Deber Ventilation og varetager virksomhedens administrative funktioner med stor professionalisme. Hun sikrer at daglige operationer forløber gnidningsfrit og koordinerer mellem forskellige afdelinger.",
+  "image": "/api/attachments/Søs Dahlhus (Ny).png",
+  "expertise": [
+    "Administration",
+    "HR",
+    "Organisation",
+    "Kvalitetsstyring"
+  ],
+  "specialties": [
+    "Administrativ ledelse",
+    "Procesoptimering",
+    "Personaleadministration"
+  ],
+  "isLeader": true,
+  "order": 3
+}

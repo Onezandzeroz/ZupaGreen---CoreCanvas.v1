@@ -1,0 +1,12 @@
+{
+  "id": "8",
+  "name": "Rasmus Nielsen",
+  "position": "Indregulerings-tekniker",
+  "bio": "Rasmus er specialiseret i indregulering af ventilationsanlæg og sikrer at alle systemer kører optimalt med korrekt luftfordeling.",
+  "image": null,
+  "email": "rn@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": false,
+  "department": "Teknisk Afdeling",
+  "order": 5
+}

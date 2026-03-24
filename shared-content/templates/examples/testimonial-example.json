@@ -1,0 +1,12 @@
+{
+  "id": "example-testimonial-001",
+  "name": "Mette Andersen",
+  "company": "Novonesis A/S",
+  "content": "Deber Ventilation har været en uvurderlig partner i vores arbejde med at optimere indeklimaet i vores produktionsfaciliteter. Deres tekniske ekspertise og forståelse for vores komplekse behov har resulteret i løsninger der både reducerer vores energiforbrug og forbedrer arbejdsmiljøet for vores medarbejdere. Vi kan varmt anbefale dem til alle med krav til professionel ventilation.",
+  "rating": 5,
+  "year": "2024",
+  "industry": "Biotech & Life Science",
+  "image": "/api/attachments/example-testimonial.png",
+  "featured": true,
+  "order": 1
+}

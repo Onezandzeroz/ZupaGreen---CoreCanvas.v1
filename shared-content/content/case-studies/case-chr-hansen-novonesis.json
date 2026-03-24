@@ -1,0 +1,23 @@
+{
+  "title": "Chr. Hansen (Novonesis) - Laboratorium",
+  "slug": "chr-hansen-novonesis-laboratorium",
+  "category": "Industri & Laboratorium",
+  "client": "Chr. Hansen",
+  "location": "Hørsholm",
+  "year": "2025",
+  "totalentreprenor": "Egil Rasmussen",
+  "projektering": "Sweco og Deber Ventilation",
+  "anlaeg": "Systemair Geniox",
+  "challenge": "For Chr. Hansen skulle vi levere en ventilationsløsning til laboratorie- og kontorbygning med specifikke krav til luftkvalitet og temperaturkontrol. Laboratorier kræver præcis ventilation for at sikre korrekt arbejdsmiljø og sikkerhed.",
+  "solution": "Vi leverede en komplet ventilationsløsning med Systemair Geniox anlæg tilpasset både laboratorie- og kontorområder. Systemet sikrer optimal luftudskiftning og temperaturkontrol i alle rum.",
+  "result": "Projektet er succesfuldt gennemført med levering i 2025. Laboratoriet har opnået optimalt arbejdsmiljø med korrekt luftkvalitet og temperaturstyring.",
+  "image": "/api/attachments/Chr. Hansen.png",
+  "technologies": [
+    "Laboratorieventilation",
+    "Systemair Geniox",
+    "Kontorventilation",
+    "Præcis temperaturstyring"
+  ],
+  "featured": true,
+  "order": 2
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Fredericia Genbrug - Industrianlæg",
+  "slug": "fredericia-genbrug-industrianlaeg",
+  "category": "Industri",
+  "client": "Fredericia Kommune",
+  "location": "Fredericia",
+  "year": "2024",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Industriventilation",
+  "challenge": "Fredericia Genbrug havde behov for effektiv ventilation til et miljø med støv og partikler. Anlægget krævede robust ventilation med effektiv filtrering.",
+  "solution": "Vi leverede en industriel ventilationsløsning med effektiv filtrering og udsugning. Systemet håndterer støv og partikler fra genbrugsprocesserne.",
+  "result": "Genbrugsstationen har forbedret arbejdsmiljø med effektiv ventilation. Medarbejderne arbejder under forhold med reduceret støv- og partikeleksponering.",
+  "image": "/api/attachments/Fredericia Genbrug.png",
+  "technologies": [
+    "Industriventilation",
+    "Filtrering",
+    "Støvudsugning",
+    "Arbejdsmiljø"
+  ],
+  "featured": false,
+  "order": 12
+}

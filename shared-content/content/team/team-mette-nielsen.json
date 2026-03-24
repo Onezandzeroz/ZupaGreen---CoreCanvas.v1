@@ -1,0 +1,12 @@
+{
+  "id": "2",
+  "name": "Mette Nielsen",
+  "position": "Økonomichef",
+  "bio": "Mette står for den daglige drift og økonomi i virksomheden og sikrer at vi kan levere kvalitet til vores kunder.",
+  "image": "/api/attachments/mette-nielsen.png",
+  "email": "mn@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": true,
+  "department": "Ledelse",
+  "order": 2
+}

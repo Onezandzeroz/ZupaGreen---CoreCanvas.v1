@@ -1,0 +1,26 @@
+{
+  "name": "Kasper Kiehn",
+  "position": "Direktør",
+  "department": "Ledelse",
+  "email": "kk@deberventilation.dk",
+  "phone": "+45 2585 3097",
+  "experience": "20+ år",
+  "bio": "Kasper Kiehn er direktør hos Deber Ventilation med omfattende erfaring inden for ventilationsbranchen. Han har ansvar for den daglige ledelse og strategisk udvikling af virksomheden og er kendt for sin dybdegående viden om branchen.",
+  "image": "/api/attachments/Kasper Kiehnn.png",
+  "expertise": [
+    "Ledelse",
+    "Strategi",
+    "Projektudvikling",
+    "Forretningsudvikling"
+  ],
+  "certifications": [
+    "VDV-certificering"
+  ],
+  "specialties": [
+    "Virksomhedsledelse",
+    "Strategisk planlægning",
+    "Kunderelationer"
+  ],
+  "isLeader": true,
+  "order": 2
+}

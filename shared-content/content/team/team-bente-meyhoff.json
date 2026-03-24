@@ -1,0 +1,23 @@
+{
+  "name": "Bente Meyhoff",
+  "position": "Bogholderi",
+  "department": "Administration",
+  "email": "bm@deberventilation.dk",
+  "phone": "+45 3044 0296",
+  "experience": "10+ år",
+  "bio": "Bente Meyhoff varetager bogholderiet hos Deber Ventilation og sikrer korrekt økonomisk administration. Hun står for fakturering, bogføring og økonomisk rapportering i virksomheden.",
+  "image": "/api/attachments/Profil mangler kvinde.png",
+  "expertise": [
+    "Bogholderi",
+    "Regnskab",
+    "Økonomi",
+    "Fakturering"
+  ],
+  "specialties": [
+    "Økonomisk administration",
+    "Bogføring",
+    "Debitor/Kreditor"
+  ],
+  "isLeader": false,
+  "order": 7
+}

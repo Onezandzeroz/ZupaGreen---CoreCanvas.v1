@@ -1,0 +1,5 @@
+{
+  "/api/attachments/[filename]/route": "app/api/attachments/[filename]/route.js",
+  "/api/content/route": "app/api/content/route.js",
+  "/api/templates/route": "app/api/templates/route.js"
+}

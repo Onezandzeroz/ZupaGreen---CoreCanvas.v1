@@ -1,0 +1,12 @@
+{
+  "id": "11",
+  "name": "Joseph Debena",
+  "position": "Administrerende direktør",
+  "bio": "Har arbejdet som Konge",
+  "image": "/api/attachments/1773525991704_Trustee1.png",
+  "email": "deber@gmail.com",
+  "phone": "8997744",
+  "isLeader": true,
+  "department": "AI",
+  "order": 1
+}

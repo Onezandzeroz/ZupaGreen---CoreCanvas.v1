@@ -1,0 +1,12 @@
+{
+  "id": "4",
+  "name": "Lars Jensen",
+  "position": "Servicetekniker",
+  "bio": "Lars har over 15 års erfaring med service og vedligeholdelse af ventilationsanlæg. Han er kendt for sin hurtige respons og grundige arbejde.",
+  "image": null,
+  "email": "lj@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": false,
+  "department": "Service",
+  "order": 1
+}

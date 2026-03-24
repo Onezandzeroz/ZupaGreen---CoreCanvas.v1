@@ -1,0 +1,24 @@
+{
+  "title": "Sydhavnsvej Haderslev - Boliger",
+  "slug": "sydhavnsvej-haderslev-boliger",
+  "category": "Boligbyggeri",
+  "client": "HAB",
+  "location": "Haderslev",
+  "year": "2024",
+  "projektering": "Viggo Madsen og Deber Ventilation",
+  "anlaeg": "Trykstyret ventilator fra Airforce, Tridium CTS",
+  "challenge": "På Sydhavnsvej i Haderslev skulle der etableres ventilation i 88 boliger med behov for smart styring og energiøkonomisering. Projektet krævede en løsning der kunne tilpasses de enkelte boligers behov.",
+  "solution": "I 88 boliger er der installeret behovstyret smart ventilation med trykstyrede ventilatorer fra Airforce og Tridium CTS-styring. Systemet tilpasser automatisk ventilationen efter boligernes faktiske behov.",
+  "result": "Boligerne har intelligent ventilation der tilpasser sig beboernes adfærd. Dette har resulteret i både forbedret indeklima og reduceret energiforbrug.",
+  "image": "/api/attachments/Sydhavnsvej Haderslev.png",
+  "technologies": [
+    "Smart ventilation",
+    "Behovsstyring",
+    "CTS-styring",
+    "Tridium",
+    "Airforce",
+    "Energioptimering"
+  ],
+  "featured": false,
+  "order": 7
+}

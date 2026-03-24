@@ -1,0 +1,27 @@
+{
+  "name": "Nikolaj Thomsen",
+  "position": "HVAC Specialist/afdelingsleder",
+  "department": "Teknik",
+  "email": "nit@deberventilation.dk",
+  "phone": "+45 5258 4948",
+  "experience": "15+ år",
+  "bio": "Nikolaj Thomsen er HVAC specialist og afdelingsleder hos Deber Ventilation med specialviden inden for HVAC-systemer og ventilationsteknik. Han leder det tekniske team og sikrer høj kvalitet i alle projekter.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "HVAC-systemer",
+    "Ventilationsteknik",
+    "Energioptimering",
+    "Indregulering"
+  ],
+  "certifications": [
+    "HVAC-certificering",
+    "VDV-certificering"
+  ],
+  "specialties": [
+    "HVAC-løsninger",
+    "Teknisk projektledelse",
+    "Systemoptimering"
+  ],
+  "isLeader": false,
+  "order": 4
+}

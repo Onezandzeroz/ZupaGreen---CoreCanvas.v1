@@ -1,0 +1,22 @@
+{
+  "name": "Bo Bisgaard",
+  "position": "Arbejdsmand/lager",
+  "department": "Lager",
+  "email": "bb@deberventilation.dk",
+  "experience": "5+ år",
+  "bio": "Bo Bisgaard er arbejdsmand hos Deber Ventilation og bistår med diverse praktiske opgaver og rensning af anlæg. Han er en alsidig medarbejder der hjælper hvor det er nødvendigt.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Praktisk arbejde",
+    "Rensning",
+    "Håndværk",
+    "Drift"
+  ],
+  "specialties": [
+    "Anlægsrens",
+    "Praktisk assistance",
+    "Driftsupport"
+  ],
+  "isLeader": false,
+  "order": 19
+}

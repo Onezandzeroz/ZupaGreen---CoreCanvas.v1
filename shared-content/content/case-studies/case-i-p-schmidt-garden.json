@@ -1,0 +1,22 @@
+{
+  "title": "I P Schmidt Gården - Boligbyggeri",
+  "slug": "i-p-schmidt-garden-boligbyggeri",
+  "category": "Boligbyggeri",
+  "client": "Boligselskab",
+  "location": "Danmark",
+  "year": "2024",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Decentral ventilation",
+  "challenge": "I P Schmidt Gården er et boligbyggeri der krævede modernisering af ventilationen. Projektet skulle levere forbedret indeklima med lavt energiforbrug.",
+  "solution": "Vi leverede decentral ventilation med varmegenvinding tilpasset den eksisterende bygningsstruktur. Installationen blev udført med minimal forstyrrelse for beboerne.",
+  "result": "Boligbyggeriet har forbedret indeklima med reduceret energiforbrug. Beboerne har konstant frisk luft og bedre temperaturforhold.",
+  "image": "/api/attachments/I P Schmidt Gården - Fredericia kommune.png",
+  "technologies": [
+    "Boligventilation",
+    "Decentral ventilation",
+    "Renovering",
+    "Varmegenvinding"
+  ],
+  "featured": false,
+  "order": 16
+}

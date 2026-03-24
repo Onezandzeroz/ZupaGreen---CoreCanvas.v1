@@ -1,0 +1,3 @@
+{
+  "/api/attachments/[filename]/route": "app/api/attachments/[filename]/route.js"
+}

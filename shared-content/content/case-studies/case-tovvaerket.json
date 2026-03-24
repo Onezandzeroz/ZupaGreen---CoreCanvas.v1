@@ -1,0 +1,24 @@
+{
+  "title": "Tovværket - Boligbyggeri",
+  "slug": "tovvaerket-boligbyggeri",
+  "category": "Boligbyggeri",
+  "client": "Lejerbo",
+  "location": "Danmark",
+  "year": "2023",
+  "totalentreprenor": "Raundahl og Morsby",
+  "projektering": "Ingeniør'ne og Deber Ventilation",
+  "anlaeg": "ECO275",
+  "challenge": "Tovværket er et boligbyggeri med 88 boliger der krævede en effektiv ventilationsløsning med integreret brandsikring. Projektet skulle levere decentral ventilation med høj energieffektivitet.",
+  "solution": "I projektet er der installeret 88 decentrale ventilationsanlæg af typen ECO275. Brandsikringen er udført som et røgventileret system der sikrer trykudjævning og røgfri flugtveje.",
+  "result": "Boligbyggeriet har moderne decentral ventilation med varmegenvinding og fuld brandsikring. Beboerne har konstant frisk luft med lavt energiforbrug.",
+  "image": "/api/attachments/Tovværket - LejerBo.png",
+  "technologies": [
+    "Boligventilation",
+    "Decentral ventilation",
+    "Brandsikring",
+    "Røgventilation",
+    "ECO275"
+  ],
+  "featured": false,
+  "order": 10
+}

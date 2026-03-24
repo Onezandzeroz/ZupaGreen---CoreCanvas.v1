@@ -1,0 +1,22 @@
+:81 {
+        # Handle Content Studio CMS via query parameter
+        @cms query XTransformPort=3006
+        handle @cms {
+                reverse_proxy localhost:3006 {
+                        header_up Host {host}
+                        header_up X-Forwarded-For {remote_host}
+                        header_up X-Forwarded-Proto {scheme}
+                        header_up X-Real-IP {remote_host}
+                }
+        }
+
+        # Default - route to frontend on port 3000
+        handle {
+                reverse_proxy localhost:3000 {
+                        header_up Host {host}
+                        header_up X-Forwarded-For {remote_host}
+                        header_up X-Forwarded-Proto {scheme}
+                        header_up X-Real-IP {remote_host}
+                }
+        }
+}

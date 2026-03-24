@@ -1,0 +1,12 @@
+{
+  "id": "1",
+  "name": "Jens Hansen",
+  "position": "Direktør",
+  "bio": "Jens har over 25 års erfaring i ventilationsbranchen og har været med til at bygge Deber Ventilation op til den virksomhed, den er i dag.",
+  "image": "/api/attachments/jens-hansen.png",
+  "email": "jh@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": true,
+  "department": "Ledelse",
+  "order": 1
+}

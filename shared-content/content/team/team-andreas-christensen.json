@@ -1,0 +1,22 @@
+{
+  "name": "Andreas Christensen",
+  "position": "Montør",
+  "department": "Montage",
+  "email": "ac@deberventilation.dk",
+  "experience": "5+ år",
+  "bio": "Andreas Christensen er montør hos Deber Ventilation og arbejder med installation af ventilationsanlæg. Han sikrer kvalitetsinstallationer og arbejder effektivt både på værkstedet og hos kunder.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Montage",
+    "Installation",
+    "Rørføring",
+    "Svejsning"
+  ],
+  "specialties": [
+    "Ventilationsmontage",
+    "Rørbinding",
+    "Installationsarbejde"
+  ],
+  "isLeader": false,
+  "order": 16
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Jens Andreasen",
+  "position": "Lager",
+  "department": "Lager",
+  "email": "ja@deberventilation.dk",
+  "experience": "5+ år",
+  "bio": "Jens Andreasen arbejder på lageret hos Deber Ventilation og sikrer korrekt varehåndtering og logistik. Han står for modtagelse, lagring og ekspedition af materialer og reservedele.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Lagerstyring",
+    "Logistik",
+    "Varehåndtering",
+    "Lageradministration"
+  ],
+  "specialties": [
+    "Lagerdrift",
+    "Varemodtagelse",
+    "Ekspedition"
+  ],
+  "isLeader": false,
+  "order": 18
+}

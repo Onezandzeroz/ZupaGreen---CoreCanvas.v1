@@ -1,0 +1,26 @@
+{
+  "name": "Tom Gram Pedersen",
+  "position": "Adm. Direktør",
+  "department": "Ledelse",
+  "email": "tgp@deberventilation.dk",
+  "phone": "+45 2334 0372",
+  "experience": "28+ år",
+  "bio": "Tom Gram Pedersen er administrerende direktør hos Deber Ventilation med omfattende erfaring inden for ventilationsbranchen. Han har ansvar for den daglige ledelse og strategisk udvikling af virksomheden og har været med til at opbygge virksomheden til en førende aktør inden for ventilation i Danmark.",
+  "image": "/api/attachments/Tom Gram Pedersen (Ny).png",
+  "expertise": [
+    "Ledelse",
+    "Strategi",
+    "Projektudvikling",
+    "Forretningsudvikling"
+  ],
+  "certifications": [
+    "VDV-certificering"
+  ],
+  "specialties": [
+    "Virksomhedsledelse",
+    "Strategisk planlægning",
+    "Kunderelationer"
+  ],
+  "isLeader": true,
+  "order": 1
+}

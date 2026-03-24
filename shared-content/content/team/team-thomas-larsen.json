@@ -1,0 +1,12 @@
+{
+  "id": "7",
+  "name": "Thomas Larsen",
+  "position": "Beregningsingeniør",
+  "bio": "Thomas står for de tekniske beregninger og sikrer at alle ventilationsanlæg er korrekt dimensioneret for optimal ydeevne og energieffektivitet.",
+  "image": null,
+  "email": "tl@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": false,
+  "department": "Teknisk Afdeling",
+  "order": 4
+}

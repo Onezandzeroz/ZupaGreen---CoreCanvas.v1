@@ -1,0 +1,24 @@
+{
+  "title": "DEME Offshore - Kontorbygning",
+  "slug": "deme-offshore-kontorbygning",
+  "category": "Erhverv",
+  "client": "DEME Offshore",
+  "location": "Esbjerg",
+  "year": "2024",
+  "totalentreprenor": "Kjærh og Trillingsgaard",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Exhausto VEX4080RHP, VEX170CF",
+  "challenge": "DEME Offshore havde behov for en moderne ventilationsløsning til deres kontorbygning. Bygningen skulle have effektiv ventilation med brandsikring og røgudluftning for kælderen.",
+  "solution": "Vi leverede Exhausto VEX4080RHP og VEX170CF anlæg til kontorbygningen. Brandsikringen er lavet som et spjældsikret system samt røgudluftning for kælderen, hvilket sikrer fuld overholdelse af brandsikringskravene.",
+  "result": "Kontorbygningen har moderne ventilation med integreret brandsikring. Medarbejderne nyder godt af optimalt indeklima og sikkerheden er i top.",
+  "image": "/api/attachments/DEME Offshore.png",
+  "technologies": [
+    "Kontorventilation",
+    "Brandsikring",
+    "Spjældsikring",
+    "Røgudluftning",
+    "Exhausto"
+  ],
+  "featured": false,
+  "order": 6
+}

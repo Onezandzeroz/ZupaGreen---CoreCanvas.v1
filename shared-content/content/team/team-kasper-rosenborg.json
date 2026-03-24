@@ -1,0 +1,25 @@
+{
+  "name": "Kasper Rosenborg",
+  "position": "Servicetekniker",
+  "department": "Service",
+  "email": "kr@deberventilation.dk",
+  "experience": "5+ år",
+  "bio": "Kasper Rosenborg er servicetekniker hos Deber Ventilation og udfører service og vedligeholdelse af ventilationsanlæg. Han er dedikeret til at sikre optimal drift af kundernes anlæg.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Service",
+    "Vedligeholdelse",
+    "Fejlfinding",
+    "Reparation"
+  ],
+  "certifications": [
+    "Elektrikercertificering"
+  ],
+  "specialties": [
+    "Anlægsservice",
+    "Fejlsøgning",
+    "Forebyggende vedligeholdelse"
+  ],
+  "isLeader": false,
+  "order": 15
+}

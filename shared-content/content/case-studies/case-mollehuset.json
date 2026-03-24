@@ -1,0 +1,22 @@
+{
+  "title": "Møllehuset - Boligbyggeri",
+  "slug": "mollehuset-boligbyggeri",
+  "category": "Boligbyggeri",
+  "client": "Boligselskab",
+  "location": "Danmark",
+  "year": "2024",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Decentral ventilation",
+  "challenge": "Møllehuset er et boligbyggeri med krav om moderne ventilationsløsning med varmegenvinding. Boligerne skulle have energieffektiv ventilation med lavt lydniveau.",
+  "solution": "Vi leverede decentral ventilation med varmegenvinding tilpasset boligbyggeriet. Hver bolig har sit eget anlæg med individuel styring.",
+  "result": "Boligerne har effektiv ventilation med lavt energiforbrug og støjsvag drift. Beboerne har konstant frisk luft med behagelig temperatur.",
+  "image": "/api/attachments/Møllehuset - Vejle kommune.png",
+  "technologies": [
+    "Boligventilation",
+    "Decentral ventilation",
+    "Varmegenvinding",
+    "Energibesparelse"
+  ],
+  "featured": false,
+  "order": 14
+}

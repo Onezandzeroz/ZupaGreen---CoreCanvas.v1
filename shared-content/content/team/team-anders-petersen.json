@@ -1,0 +1,12 @@
+{
+  "id": "10",
+  "name": "Anders Petersen",
+  "position": "Installatør",
+  "bio": "Anders er specialiseret i installation af ventilationsanlæg i både private boliger og erhvervsbygninger. Han sikrer altid kvalitetsarbejde.",
+  "image": null,
+  "email": "ap@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": false,
+  "department": "Installation",
+  "order": 2
+}

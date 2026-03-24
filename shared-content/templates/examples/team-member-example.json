@@ -1,0 +1,16 @@
+{
+  "name": "Henrik Møller",
+  "position": "Teknisk Direktør",
+  "department": "Ledelse",
+  "email": "hm@deberventilation.dk",
+  "phone": "+45 2334 0400",
+  "experience": "25+ år",
+  "education": "Ingeniør fra DTU, Energiteknik",
+  "bio": "Henrik Møller er teknisk direktør hos Deber Ventilation med over 25 års erfaring inden for ventilationsbranchen. Han har været med til at udvikle innovative løsninger for en række store projekter i Danmark og har specialiseret sig i komplekse industriløsninger og bæredygtig ventilation. Henrik er kendt for sin dybdegående tekniske viden og sin evne til at finde optimale løsninger på svære udfordringer.",
+  "image": "/api/attachments/example-team-portrait.png",
+  "expertise": ["Industriventilation", "Bæredygtige løsninger", "Projektledelse", "Energioptimering"],
+  "certifications": ["Certificeret Energikonsulent", "VDV-certificering"],
+  "specialties": ["Komplekse industrianlæg", "Energioptimering", "Varmegenvinding"],
+  "isLeader": true,
+  "order": 2
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Frederik Bang",
+  "position": "Projektleder",
+  "department": "Projekt",
+  "email": "fb@deberventilation.dk",
+  "experience": "10+ år",
+  "bio": "Frederik Bang er projektleder hos Deber Ventilation og har ansvar for planlægning og gennemførelse af ventilationsprojekter. Han sikrer at projekter leveres til tiden og inden for budgettet.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Projektledelse",
+    "Planlægning",
+    "Koordinering",
+    "Kundekontakt"
+  ],
+  "certifications": [
+    "Projektledercertificering"
+  ],
+  "specialties": [
+    "Projektstyring",
+    "Tidsplanlægning",
+    "Ressourceallokering"
+  ],
+  "isLeader": false,
+  "order": 8
+}

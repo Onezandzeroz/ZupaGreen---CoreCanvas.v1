@@ -1,0 +1,23 @@
+{
+  "title": "Sønderborg Sygehus",
+  "slug": "sonderborg-sygehus",
+  "category": "Sundhed",
+  "client": "Region Syddanmark",
+  "location": "Sønderborg",
+  "year": "2025",
+  "totalentreprenor": "Egil Rasmussen",
+  "projektering": "Norconsult og Deber Ventilation",
+  "anlaeg": "Systemair Geniox, NB Ventilation",
+  "challenge": "Sønderborg Sygehus havde behov for en omfattende ventilationsløsning til sygehusdrift med høje krav til luftkvalitet og hygiejne. Udfordringen var at integrere avancerede ventilationssystemer i et moderne sygehushusmiljø med strenge krav til driftssikkerhed og indeklima.",
+  "solution": "Vi leverede en komplet ventilationsløsning med Systemair Geniox anlæg optimeret til sygehusdrift. Systemet er designet til at sikre optimal luftkvalitet og temperaturregulering med minimal energiforbrug og høj driftssikkerhed.",
+  "result": "Succesfuld implementering af ventilationssystem der opfylder alle krav til moderne sygehusdrift. Sygehuset har opnået forbedret indeklima for både patienter og personale, samt reduceret energiforbrug.",
+  "image": "/api/attachments/Sønderborg Sygehus.png",
+  "technologies": [
+    "Sygehusventilation",
+    "Systemair Geniox",
+    "Energioptimering",
+    "Indeklima"
+  ],
+  "featured": true,
+  "order": 1
+}

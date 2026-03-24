@@ -1,0 +1,22 @@
+{
+  "title": "ALFA Tower - Kontorbygning",
+  "slug": "alfa-tower-kontorbygning",
+  "category": "Erhverv",
+  "client": "ALFA Development",
+  "location": "Danmark",
+  "year": "2024",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Exhausto VEX serie",
+  "challenge": "ALFA Tower er et moderne kontorbyggeri med høje krav til indeklima og energiforbrug. Ventilationsløsningen skulle understøtte fleksible kontorløsninger med optimal luftkvalitet.",
+  "solution": "Vi leverede en skræddersyet ventilationsløsning med Exhausto VEX anlæg tilpasset moderne kontormiljø. Systemet sikrer effektiv luftudskiftning med varmegenvinding.",
+  "result": "Kontorbygningen har moderne ventilation der sikrer produktivt arbejdsmiljø. Medarbejderne nyder godt af frisk luft og behagelig temperatur.",
+  "image": "/api/attachments/ALFA Tower - Oxdal ejendomme.png",
+  "technologies": [
+    "Kontorventilation",
+    "Exhausto",
+    "Varmegenvinding",
+    "Indeklima"
+  ],
+  "featured": false,
+  "order": 11
+}

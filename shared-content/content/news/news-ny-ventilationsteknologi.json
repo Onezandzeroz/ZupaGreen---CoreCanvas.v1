@@ -1,0 +1,12 @@
+{
+  "id": "1",
+  "title": "Ny ventilationsteknologi introduceret",
+  "slug": "ny-ventilationsteknologi-introduceret",
+  "excerpt": "Vi introducerer den nyeste ventilationsteknologi på det danske marked for bedre indeklima og energibesparelse.",
+  "content": "<p>Deber Ventilation er stolte af at introducere den nyeste generation af ventilationsteknologi på det danske marked. Denne teknologi kombinerer energieffektivitet med optimal luftkvalitet.</p><p>De nye systemer er designet til at reducere energiforbruget med op til 30% sammenlignet med traditionelle løsninger, samtidig med at de sikrer et sundt og behageligt indeklima.</p>",
+  "image": "/api/attachments/news-ventilation-tech.png",
+  "publishedTime": "2025-01-10T10:00:00Z",
+  "author": "Deber Ventilation",
+  "tags": ["teknologi", "innovation", "energi"],
+  "featured": true
+}

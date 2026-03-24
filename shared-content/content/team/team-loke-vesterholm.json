@@ -1,0 +1,22 @@
+{
+  "name": "Loke Vesterholm",
+  "position": "Montør",
+  "department": "Montage",
+  "email": "lv@deberventilation.dk",
+  "experience": "5+ år",
+  "bio": "Loke Vesterholm er montør hos Deber Ventilation og arbejder med installation af ventilationsanlæg. Han er en pålidelig håndværker med fokus på kvalitet og sikkerhed.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Montage",
+    "Installation",
+    "Rørføring",
+    "Svejsning"
+  ],
+  "specialties": [
+    "Ventilationsmontage",
+    "Rørbinding",
+    "Installationsarbejde"
+  ],
+  "isLeader": false,
+  "order": 17
+}

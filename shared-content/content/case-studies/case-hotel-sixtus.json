@@ -1,0 +1,24 @@
+{
+  "title": "Hotel Sixtus - Hotel og Konference",
+  "slug": "hotel-sixtus-hotel-konference",
+  "category": "Hotel & Erhverv",
+  "client": "Hotel Sixtus",
+  "location": "Danmark",
+  "year": "2024",
+  "totalentreprenor": "LIST BYG",
+  "projektering": "Artelia og Deber Ventilation",
+  "anlaeg": "IV, Nilan",
+  "challenge": "Hotel Sixtus skulle have en komplet ventilationsløsning der kunne håndtere både hotelværelser, konferencefaciliteter og fællesområder. Udfordringen var at skabe en løsning der var både energieffektiv og støjsvag.",
+  "solution": "Vi leverede en ventilationsløsning med IV og Nilan anlæg tilpasset hotellets forskellige zoner. Systemet sikrer optimal luftkvalitet på værelserne og effektiv ventilation i konferencelokalerne.",
+  "result": "Hotellet har opnået forbedret indeklima for gæster og konferencedeltagere. Den energieffektive løsning har også reduceret hotellets driftsomkostninger.",
+  "image": "/api/attachments/Hotel Sixtus.png",
+  "technologies": [
+    "Hotelventilation",
+    "Konferenceventilation",
+    "IV",
+    "Nilan",
+    "Energioptimering"
+  ],
+  "featured": false,
+  "order": 8
+}

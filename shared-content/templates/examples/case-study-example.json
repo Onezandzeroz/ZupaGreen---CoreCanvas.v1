@@ -1,0 +1,20 @@
+{
+  "title": "Hotel Haraldskær - Komplet Ventilationsløsning",
+  "slug": "hotel-haraldskaer-komplet-ventilationsloesning",
+  "category": "Hotel & Erhverv",
+  "client": "Hotel Haraldskær",
+  "location": "Vejen",
+  "year": "2023",
+  "totalentreprenor": "LIST BYG",
+  "projektering": "Deber Ventilation A/S",
+  "anlaeg": "Exhausto VEX4080, VEX170, VEX150, VEX40",
+  "challenge": "Hotellet havde behov for en komplet ventilationsløsning der kunne håndtere meget forskellige behov: værelser, restaurant, industrikøkken, konferencesal og kælderområder. Udfordringen var at integrere systemerne i både eksisterende og ny bygningsmasse samtidig med at brandsikringskravene blev overholdt.",
+  "solution": "Vi leverede en komplet ventilationsløsning med brandsikring via spjældsikring og ABV for elevatorer. Anlæggene blev dimensioneret til at håndtere de specifikke krav for hvert område - fra høje krav til luftkvalitet på værelserne til effektiv udsugning i industrikøkkenet. Renoveringen blev tilpasset eksisterende og ny bygningsmasse med minimal forstyrrelse af hotellets drift.",
+  "result": "Succesfuld implementering af ventilationssystem der opfylder alle krav til hotel og industrikøkken. Hotellet har opnået forbedret indeklima, reduceret energiforbrug og fuld overholdelse af brandsikringskrav. Gæsterne har bemærket markant forbedring af luftkvaliteten på værelserne.",
+  "image": "/api/attachments/example-case-study.png",
+  "images": [],
+  "technologies": ["Hotelventilation", "Industrikøkken", "Brandsikring", "Spjældsikring", "ABV Systemer", "Varmegenvinding"],
+  "testimonial": "Deber Ventilation har leveret en professionel løsning der perfekt imødekommer vores komplekse ventilationsbehov på hotellet. Samarbejdet har været fremragende fra start til slut.",
+  "featured": true,
+  "order": 1
+}

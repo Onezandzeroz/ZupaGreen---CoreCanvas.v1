@@ -1,0 +1,25 @@
+{
+  "name": "Tore Sørensen",
+  "position": "Projektleder",
+  "department": "Projekt",
+  "email": "ts@deberventilation.dk",
+  "experience": "10+ år",
+  "bio": "Tore Sørensen er projektleder hos Deber Ventilation og har ansvar for planlægning og gennemførelse af ventilationsprojekter. Han er kendt for sin evne til at håndtere komplekse projekter og sikre kundetilfredshed.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Projektledelse",
+    "Planlægning",
+    "Koordinering",
+    "Kundekontakt"
+  ],
+  "certifications": [
+    "Projektledercertificering"
+  ],
+  "specialties": [
+    "Projektstyring",
+    "Tidsplanlægning",
+    "Ressourceallokering"
+  ],
+  "isLeader": false,
+  "order": 10
+}

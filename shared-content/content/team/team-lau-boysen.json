@@ -1,0 +1,25 @@
+{
+  "name": "Lau Boysen",
+  "position": "Servicetekniker",
+  "department": "Service",
+  "email": "lb@deberventilation.dk",
+  "experience": "5+ år",
+  "bio": "Lau Boysen er servicetekniker hos Deber Ventilation og udfører service og vedligeholdelse af ventilationsanlæg. Han er kendt for sin grundige tilgang og evne til hurtigt at identificere og løse problemer.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Service",
+    "Vedligeholdelse",
+    "Fejlfinding",
+    "Reparation"
+  ],
+  "certifications": [
+    "Elektrikercertificering"
+  ],
+  "specialties": [
+    "Anlægsservice",
+    "Fejlsøgning",
+    "Forebyggende vedligeholdelse"
+  ],
+  "isLeader": false,
+  "order": 13
+}

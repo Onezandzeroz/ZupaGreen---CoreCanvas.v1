@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 350 350"
+     width="350"
+     height="350">
+  <!--
+    Static logo container using external image reference.
+    Requirements:
+    - Place logo2.png (any resolution/aspect ratio) in the SAME DIRECTORY as this .svg file.
+    - Open the .svg via a local web server if possible (see notes below) to avoid file:// restrictions.
+    - The image is automatically centered and scaled to fit while preserving aspect ratio.
+  -->
+
+  <!-- Main image reference – supports any size/resolution -->
+  <image
+    xlink:href="logo2.png"
+    href="logo2.png"
+    x="0"
+    y="0"
+    width="100%"
+    height="100%"
+    preserveAspectRatio="xMidYMid meet"
+  />
+
+  <!-- Dark fallback background shown only if the image fails to load -->
+  <rect x="0" y="0" width="350" height="350" fill="#1e1e1e"/>
+
+</svg>

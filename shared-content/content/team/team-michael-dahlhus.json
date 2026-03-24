@@ -1,0 +1,22 @@
+{
+  "name": "Michael Dahlhus",
+  "position": "Rens og arbejdsmand",
+  "department": "Drift",
+  "email": "md@deberventilation.dk",
+  "experience": "5+ år",
+  "bio": "Michael Dahlhus er arbejdsmand hos Deber Ventilation og bistår med diverse praktiske opgaver og rensning af anlæg. Han sikrer at ventilationsanlæg holdes rene og velfungerende.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Praktisk arbejde",
+    "Rensning",
+    "Håndværk",
+    "Drift"
+  ],
+  "specialties": [
+    "Anlægsrens",
+    "Praktisk assistance",
+    "Driftsupport"
+  ],
+  "isLeader": false,
+  "order": 20
+}

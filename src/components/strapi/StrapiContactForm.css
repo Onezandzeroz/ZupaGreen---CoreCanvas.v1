@@ -1,0 +1,67 @@
+.strapi-contact-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.strapi-form-group {
+  margin-bottom: 15px;
+}
+
+.strapi-form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.strapi-form-input,
+.strapi-form-textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+.strapi-form-textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.strapi-submit-button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100%;
+  transition: background-color 0.3s ease;
+}
+
+.strapi-submit-button:hover {
+  background-color: #45a049;
+}
+
+.strapi-submit-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.strapi-alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+.strapi-alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.strapi-alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}

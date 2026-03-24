@@ -1,0 +1,13 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/attachments/[filename]/route": "/api/attachments/[filename]",
+  "/api/auth/login/route": "/api/auth/login",
+  "/api/auth/logout/route": "/api/auth/logout",
+  "/api/content/[type]/[filename]/route": "/api/content/[type]/[filename]",
+  "/api/content/route": "/api/content",
+  "/api/templates/route": "/api/templates",
+  "/api/upload/route": "/api/upload",
+  "/login/page": "/login",
+  "/page": "/"
+}

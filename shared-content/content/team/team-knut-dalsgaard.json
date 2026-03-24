@@ -1,0 +1,25 @@
+{
+  "name": "Knut Dalsgaard",
+  "position": "Projektleder",
+  "department": "Projekt",
+  "email": "kd@deberventilation.dk",
+  "experience": "10+ år",
+  "bio": "Knut Dalsgaard er projektleder hos Deber Ventilation og har ansvar for planlægning og gennemførelse af ventilationsprojekter. Han har omfattende erfaring med både mindre og større installationsprojekter.",
+  "image": "/api/attachments/Profil mangler.jpg",
+  "expertise": [
+    "Projektledelse",
+    "Planlægning",
+    "Koordinering",
+    "Kundekontakt"
+  ],
+  "certifications": [
+    "Projektledercertificering"
+  ],
+  "specialties": [
+    "Projektstyring",
+    "Tidsplanlægning",
+    "Ressourceallokering"
+  ],
+  "isLeader": false,
+  "order": 9
+}

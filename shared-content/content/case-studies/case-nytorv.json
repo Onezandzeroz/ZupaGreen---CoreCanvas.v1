@@ -1,0 +1,22 @@
+{
+  "title": "Nytorv - 30 Seniorboliger",
+  "slug": "nytorv-30-seniorboliger",
+  "category": "Boligbyggeri",
+  "client": "Seniorbolig",
+  "location": "Danmark",
+  "year": "2024",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Genvex ECO serie",
+  "challenge": "Nytorv er et seniorboligbyggeri med 30 boliger. Projektet krævede energieffektiv ventilation der var let at betjene for ældre beboere.",
+  "solution": "Vi leverede Genvex ECO anlæg med automatisk styring og minimalt vedligeholdelsesbehov. Systemet sikrer konstant luftudskiftning med varmegenvinding.",
+  "result": "Seniorboligerne har moderne ventilation med optimal luftkvalitet. Beboerne har frisk luft og behagelig temperatur uden aktiv styring.",
+  "image": "/api/attachments/Nytorv -  Seniorboliger.png",
+  "technologies": [
+    "Seniorboligventilation",
+    "Genvex",
+    "Varmegenvinding",
+    "Automatisk styring"
+  ],
+  "featured": false,
+  "order": 15
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Hirsehaven - Boligbyggeri",
+  "slug": "hirsehaven-boligbyggeri",
+  "category": "Boligbyggeri",
+  "client": "Heimstaden",
+  "location": "Danmark",
+  "year": "2024",
+  "totalentreprenor": "Raundahl og Moesby",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Genvex eco 275",
+  "challenge": "Hirsehaven er et boligprojekt med krav om energieffektiv ventilation. Boligerne skulle have moderne ventilationsløsninger med varmegenvinding for at opfylde gældende bygningsreglement.",
+  "solution": "Vi leverede Genvex eco 275 anlæg med indbygget varmegenvinding. Anlæggene sikrer konstant luftudskiftning med minimalt varmetab og lavt strømforbrug.",
+  "result": "Boligerne har opnået optimalt indeklima med lavt energiforbrug. Beboerne har konstant frisk luft uden træk og kondensproblemer.",
+  "image": "/api/attachments/Hirsehaven.png",
+  "technologies": [
+    "Boligventilation",
+    "Genvex",
+    "Varmegenvinding",
+    "Energioptimering"
+  ],
+  "featured": false,
+  "order": 4
+}

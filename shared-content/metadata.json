@@ -1,0 +1,360 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "contentTypes": {
+    "news-post": {
+      "description": "News and blog posts (Seneste nyt)",
+      "directory": "json",
+      "pattern": "news-*.json"
+    },
+    "testimonial": {
+      "description": "Customer testimonials (Hvad vores kunder siger)",
+      "directory": "json",
+      "pattern": "testimonial-*.json"
+    },
+    "case-study": {
+      "description": "Case studies and projects (Udvalgte Projekter)",
+      "directory": "json",
+      "pattern": "case-*.json"
+    },
+    "team-member": {
+      "description": "Team members (Vores Team / Ledelsen)",
+      "directory": "json",
+      "pattern": "team-*.json"
+    }
+  },
+  "news/news-test-news.json": {
+    "attachments": [],
+    "links": [],
+    "createdAt": "2026-03-19T23:05:44.633Z",
+    "type": "news",
+    "template": "news-post"
+  },
+  "case-studies/case-alfa-tower.json": {
+    "attachments": [
+      "/api/attachments/ALFA Tower - Oxdal ejendomme.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:17:18.857Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-chr-hansen-novonesis.json": {
+    "attachments": [
+      "/api/attachments/Chr. Hansen.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:17:50.164Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-deme-offshore.json": {
+    "attachments": [
+      "/api/attachments/DEME Offshore.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:18:12.425Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-fredericia-genbrug.json": {
+    "attachments": [
+      "/api/attachments/Fredericia Genbrug.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:18:46.866Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-hirsehaven.json": {
+    "attachments": [
+      "/api/attachments/Hirsehaven.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:19:22.213Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-holbergshave.json": {
+    "attachments": [
+      "/api/attachments/Holbergshave - 02.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:44:28.183Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-hotel-haraldskaer.json": {
+    "attachments": [
+      "/api/attachments/Hotel Haraldskær.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:21:39.085Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-hotel-sixtus.json": {
+    "attachments": [
+      "/api/attachments/Hotel Sixtus.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:21:56.938Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-i-p-schmidt-garden.json": {
+    "attachments": [
+      "/api/attachments/I P Schmidt Gården - Fredericia kommune.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:22:18.813Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-kolding-sygehus.json": {
+    "attachments": [
+      "/api/attachments/Region Syddanmark - Kolding Sygehus.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:22:55.378Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-mollehuset.json": {
+    "attachments": [
+      "/api/attachments/Møllehuset - Vejle kommune.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:23:25.484Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-sofie-amaliegarden.json": {
+    "attachments": [
+      "/api/attachments/Sofie Amaliegården.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:23:57.587Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-sonderborg-sygehus.json": {
+    "attachments": [
+      "/api/attachments/Sønderborg Sygehus.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:24:29.783Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-sydhavnsvej-haderslev.json": {
+    "attachments": [
+      "/api/attachments/Sydhavnsvej Haderslev.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:25:05.938Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-tovvaerket.json": {
+    "attachments": [
+      "/api/attachments/Tovværket - LejerBo.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:25:35.918Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "case-studies/case-nytorv.json": {
+    "attachments": [
+      "/api/attachments/Nytorv -  Seniorboliger.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T09:26:08.752Z",
+    "type": "case-studies",
+    "template": "case-study"
+  },
+  "team/team-kasper-kiehn.json": {
+    "attachments": [],
+    "links": [],
+    "createdAt": "2026-03-23T21:57:04.255Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-søs-dahlhus.json": {
+    "attachments": [],
+    "links": [],
+    "createdAt": "2026-03-23T21:56:35.903Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-tom-gram-pedersen.json": {
+    "attachments": [],
+    "links": [],
+    "createdAt": "2026-03-23T21:56:50.534Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-kasper-rosenborg.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:41:32.122Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-knut-dalsgaard.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:41:54.599Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-lau-boysen.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:42:07.847Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-loke-vesterholm.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:42:24.259Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-michael-dahlhus.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:42:36.164Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-michael-nielsen.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:42:46.269Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-morten-gram.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:42:58.051Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-nikolaj-thomsen.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:43:15.544Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-tore-sørensen.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:43:27.185Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-viney-geertsen.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:43:41.655Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-andreas-christensen.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:43:56.977Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-bente-meyhoff.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler kvinde.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:55:16.596Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-jane-gram.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler kvinde.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:54:41.894Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-jette-tørnæs.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler kvinde.png"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:55:02.363Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-bo-bisgaard.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:55:27.846Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-frederik-bang.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:55:46.526Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "team/team-jens-andreasen.json": {
+    "attachments": [
+      "/api/attachments/Profil mangler.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T21:56:07.235Z",
+    "type": "team",
+    "template": "team-member"
+  },
+  "news/news-deber-ventilation-modtager-gazelleprisen-2025.json": {
+    "attachments": [
+      "/api/attachments/Gazellen2.jpg"
+    ],
+    "links": [],
+    "createdAt": "2026-03-23T22:33:08.793Z",
+    "type": "news",
+    "template": "news-post"
+  }
+}

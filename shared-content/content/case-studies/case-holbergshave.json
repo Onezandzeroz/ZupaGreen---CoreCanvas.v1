@@ -1,0 +1,26 @@
+{
+  "title": "Holbergshave - 27 Seniorboliger",
+  "slug": "holbergshave-27-seniorboliger",
+  "category": "Boligbyggeri",
+  "client": "Seniorbolig",
+  "location": "Danmark",
+  "year": "2024",
+  "projektering": "Deber Ventilation",
+  "anlaeg": "Genvex ECO serie",
+  "challenge": "Holbergshave er et seniorboligbyggeri med 27 boliger. Projektet krævede en ventilationsløsning der var let at betjene og sikrede optimalt indeklima for ældre beboere.",
+  "solution": "Vi leverede Genvex ECO anlæg med enkelt brugerinterface og automatisk styring. Systemet kræver minimal vedligeholdelse og sikrer konstant frisk luft.",
+  "result": "Seniorboligerne har brugervenlig ventilation med optimal luftkvalitet. Beboerne har konstant frisk luft uden behov for manuel styring.",
+  "image": "/api/attachments/Holbergshave - 02.png",
+  "images": [
+    "/api/attachments/Holbergshave - 03.png",
+    "/api/attachments/Holbergshave - 27 seniorboliger.png"
+  ],
+  "technologies": [
+    "Seniorboligventilation",
+    "Genvex",
+    "Automatisk styring",
+    "Varmegenvinding"
+  ],
+  "featured": false,
+  "order": 13
+}

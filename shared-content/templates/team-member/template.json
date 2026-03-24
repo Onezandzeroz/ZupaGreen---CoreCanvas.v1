@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "template": "team-member",
+  "description": "Template for team members (Vores Team / Ledelsen / Specialister) for Deber Ventilation website. Based on DebWeb implementation.",
+  "structure": {
+    "name": "string - Full name (required)",
+    "position": "string - Job title/position (required)",
+    "department": "select - Ledelse, Teknisk Afdeling, Projekt, Service, Installation, Administration, Lager (optional)",
+    "email": "string - Email address (optional)",
+    "phone": "string - Phone number (optional)",
+    "experience": "string - Years of experience (e.g., '20+ år') (optional)",
+    "education": "string - Education/background (optional)",
+    "bio": "textarea - Short biography (optional)",
+    "image": "string - URL to portrait photo (optional)",
+    "expertise": "array of strings - Expertise areas for leadership (Komma-separeret) (optional)",
+    "certifications": "array of strings - Professional certifications (Komma-separeret) (optional)",
+    "specialties": "array of strings - Specialty areas (Komma-separeret) (optional)",
+    "isLeader": "boolean - Whether this person is in leadership (optional)",
+    "order": "number - Display order (optional)"
+  },
+  "example": {
+    "name": "Henrik Møller",
+    "position": "Teknisk Direktør",
+    "department": "Ledelse",
+    "email": "hm@deberventilation.dk",
+    "phone": "+45 2334 0400",
+    "experience": "25+ år",
+    "education": "Ingeniør fra DTU, Energiteknik",
+    "bio": "Henrik Møller er teknisk direktør hos Deber Ventilation med over 25 års erfaring inden for ventilationsbranchen.",
+    "image": "/api/attachments/example-team-portrait.png",
+    "expertise": ["Industriventilation", "Bæredygtige løsninger", "Projektledelse", "Energioptimering"],
+    "certifications": ["Certificeret Energikonsulent", "VDV-certificering"],
+    "specialties": ["Komplekse industrianlæg", "Energioptimering"],
+    "isLeader": true,
+    "order": 2
+  },
+  "exampleFile": "templates/examples/team-member-example.json"
+}

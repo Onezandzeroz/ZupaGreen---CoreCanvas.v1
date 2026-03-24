@@ -1,0 +1,12 @@
+{
+  "id": "9",
+  "name": "Henrik Møller",
+  "position": "Montør",
+  "bio": "Henrik arbejder med montage af kanalsystemer og ventilationsenheder. Han har over 10 års erfaring og leverer altid kvalitetsarbejde.",
+  "image": null,
+  "email": "hm@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": false,
+  "department": "Installation",
+  "order": 6
+}

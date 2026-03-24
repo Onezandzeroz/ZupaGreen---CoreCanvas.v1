@@ -1,0 +1,12 @@
+{
+  "id": "6",
+  "name": "Søren Christensen",
+  "position": "Projektleder",
+  "bio": "Søren koordinerer vores større projekter og sikrer at alle tidsfrister overholdes. Han er ekspert i at kommunikere med kunder og håndværkere.",
+  "image": null,
+  "email": "sc@deber.dk",
+  "phone": "+45 75 82 15 44",
+  "isLeader": false,
+  "department": "Projekt",
+  "order": 3
+}
